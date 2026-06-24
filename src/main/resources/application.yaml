@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: AtiperaTask
+github:
+  api:
+    base-url: https://api.github.com
